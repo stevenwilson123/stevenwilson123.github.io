@@ -65,7 +65,7 @@ There was a chance the default firmware was doing something weird with the USB p
 
 This time the device manager looked like this:
 
-![](/assets/images/esp32_device_manager1.png)
+![](/assets/images/esp32_device_manager2.png)
 
 We had a *new* COM port and, perhaps more importantly, under the USB Serial Bus Devices section we had a `USB JTAG/serial debug unit`
 
